@@ -1,0 +1,54 @@
+Options -MultiViews
+DirectoryIndex index.html index.php
+RewriteEngine On
+
+# Keep HTTPS canonical for all public and WordPress paths.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Explicit API route targets avoid directory redirect behavior on POST.
+RewriteRule ^api/checkout/session/?$ api/checkout/session/index.php [L,QSA,NC]
+RewriteRule ^api/checkout/payment-intent/?$ api/checkout/payment-intent/index.php [L,QSA,NC]
+
+# Keep WordPress subdirectory paths untouched.
+RewriteRule ^wordpress(/.*)?$ - [L]
+
+# Convenience redirects for admin login.
+RewriteRule ^admin/?$ /wordpress/wp-admin/ [R=302,L]
+RewriteRule ^wp-admin/?$ /wordpress/wp-admin/ [R=302,L]
+RewriteRule ^wp-login\.php$ /wordpress/wp-login.php [R=302,L]
+
+# Static pretty routes for the public site.
+RewriteRule ^$ index.html [L]
+RewriteRule ^gallery/?$ gallery-wall.html [L]
+RewriteRule ^store/?$ store.html [L]
+RewriteRule ^info/?$ contact.html [L]
+RewriteRule ^contact/?$ contact.html [L]
+RewriteRule ^checkout/?$ checkout.html [L]
+RewriteRule ^policies/?$ policies.html [L]
+RewriteRule ^privacy/?$ privacy/index.html [L]
+RewriteRule ^legal/?$ privacy/legal-index.html [L]
+RewriteRule ^terms/?$ privacy/terms.html [L]
+RewriteRule ^privacy/legal/?$ privacy/legal-index.html [L]
+RewriteRule ^privacy/terms/?$ privacy/terms.html [L]
+
+# Keep real files/directories untouched.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+<IfModule mod_php7.c>
+  php_value upload_max_filesize 64M
+  php_value post_max_size 64M
+  php_value memory_limit 128M
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), geolocation=(), microphone=()"
+Header always set Content-Security-Policy "upgrade-insecure-requests"
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>

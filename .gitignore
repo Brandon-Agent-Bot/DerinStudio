@@ -1,0 +1,9 @@
+node_modules/
+server/uploads/
+server/requests/
+server/data/
+server/backups/
+.env
+server/.env
+api/checkout/.stripe-secret
+.DS_Store

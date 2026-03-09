@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DerinStudio | Gallery</title>
+    <meta
+      name="description"
+      content="Browse DerinStudio gallery collections and preview fine art photography prints by curated gallery themes."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://derinstudio.com/gallery" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DerinStudio" />
+    <meta property="og:title" content="DerinStudio | Gallery" />
+    <meta
+      property="og:description"
+      content="Browse DerinStudio gallery collections and preview fine art photography prints."
+    />
+    <meta property="og:url" content="https://derinstudio.com/gallery" />
+    <meta property="og:image" content="https://derinstudio.com/gallery_wall/g1/img-g1-001.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DerinStudio | Gallery" />
+    <meta
+      name="twitter:description"
+      content="Browse DerinStudio gallery collections and preview fine art photography prints."
+    />
+    <meta name="twitter:image" content="https://derinstudio.com/gallery_wall/g1/img-g1-001.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png?v=20260216" />
+    <link rel="shortcut icon" href="/favicon.png?v=20260216" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20260216" />
+    <link rel="preload" as="image" href="/gallery_wall/g1/img-g1-001.jpg?v=20260217-galleries" />
+    <link rel="preload" as="image" href="/gallery_wall/g2/img-g2-001.jpg?v=20260217-galleries" />
+    <link rel="preload" as="image" href="/gallery_wall/g3/img-g3-001.jpg?v=20260217-galleries" />
+    <link rel="preload" as="image" href="/gallery_wall/g4/img-g4-001.jpg?v=20260217-galleries" />
+    <link rel="stylesheet" href="/styles.css?v=20260219-coverflow5" />
+  </head>
+  <body class="gallery">
+    <header class="site-header">
+      <a class="site-logo" href="/">derinstudio</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="site-nav__link" href="/">Portfolio</a>
+        <a class="site-nav__link" href="/gallery">Gallery</a>
+        <a class="site-nav__link" href="/info">Info</a>
+      </nav>
+      <div class="cart-popover">
+      <a class="site-header__checkout" href="/checkout" aria-label="Checkout">
+        <svg class="site-header__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M6 6h15l-1.5 8.5H8.2L6 6Z"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <path
+            d="M6 6l-1.2-3H2.5"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <circle
+            cx="9.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+          <circle
+            cx="17.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+        </svg>
+        <span class="cart-badge" data-cart-count aria-hidden="true"></span>
+      </a>
+      <div class="mini-cart" data-mini-cart aria-label="Cart preview">
+        <div class="mini-cart__header">Cart</div>
+        <div class="mini-cart__items" data-mini-cart-items></div>
+        <div class="mini-cart__footer">
+          <span>Subtotal</span>
+          <strong data-mini-cart-total>$0</strong>
+          <a class="mini-cart__cta" href="/checkout">Checkout</a>
+        </div>
+      </div>
+
+      </div>
+    </header>
+
+    <main class="gallery-wall" data-gallery-wall>
+      <div class="gallery-wall__bg" aria-hidden="true"></div>
+
+      <div class="gallery-wall__frame" data-gallery-wall-frame>
+        <section class="gallery-coverflow" data-coverflow aria-label="Portfolio coverflow carousel">
+          <button
+            class="gallery-coverflow__nav gallery-coverflow__nav--prev"
+            type="button"
+            data-coverflow-prev
+            aria-label="Previous image"
+          >
+            <span aria-hidden="true">&#10094;</span>
+          </button>
+
+          <div
+            class="gallery-coverflow__viewport"
+            data-coverflow-viewport
+            role="listbox"
+            aria-label="Portfolio images"
+            tabindex="0"
+          ></div>
+
+          <button
+            class="gallery-coverflow__nav gallery-coverflow__nav--next"
+            type="button"
+            data-coverflow-next
+            aria-label="Next image"
+          >
+            <span aria-hidden="true">&#10095;</span>
+          </button>
+        </section>
+
+        <div class="gallery-wall__actions">
+          <a
+            class="btn fluid-book-button gallery-wall__purchase"
+            href="#"
+            data-purchase-link
+            aria-label="Purchase print"
+          >
+            <span class="fluid-book-button__label" aria-hidden="true">
+              <span class="fluid-book-button__text fluid-book-button__text--upper">Purchase Print</span>
+              <span class="fluid-book-button__text fluid-book-button__text--lower">Purchase Print</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="gallery-wall__switcher" aria-live="polite" data-gallery-switcher>
+        <p class="gallery-wall__gallery-label" data-gallery-label>Gallery</p>
+        <button class="gallery-wall__switch" type="button" data-gallery-switch>
+          Switch Gallery
+        </button>
+      </div>
+
+      <!-- Phase 4 staging hook: purchase/config panel (kept hidden for now). -->
+      <aside class="purchase-panel" data-purchase-panel hidden>
+        <h2 class="purchase-panel__title">Purchase</h2>
+        <p class="purchase-panel__meta"></p>
+      </aside>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer__grid">
+        <div class="footer__utility" aria-label="Legal links">
+          <a class="footer__link footer__link--bar" href="/privacy">Privacy</a>
+          <a class="footer__link footer__link--bar" href="/legal">Legal</a>
+        </div>
+        <div class="footer__social" aria-label="Social and contact">
+          <a
+            class="footer__icon-link"
+            data-site-instagram-link
+            href="https://www.instagram.com/derincamera/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="4.2" />
+              <circle cx="12" cy="12" r="4.1" />
+              <circle cx="17.6" cy="6.4" r="0.9" />
+            </svg>
+          </a>
+          <a class="footer__icon-link" data-site-email-link href="mailto:hello@derinstudio.com" aria-label="Email">
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2.2" />
+              <path d="M4.6 7.2 12 12.7l7.4-5.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span data-site-footer-text>@2026 DerinStudio</span>
+      </div>
+    </footer>
+
+    <script src="/prints-data.js"></script>
+    <script src="/js/core/global-core.js?v=20260304-bootstrapaccept1"></script>
+    <script src="/gallery-wall.js?v=20260304-scenesync1"></script>
+    <script src="/cursor-tracker.js"></script>
+    <script src="/cart.js"></script>
+  </body>
+</html>

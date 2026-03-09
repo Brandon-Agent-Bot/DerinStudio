@@ -1,0 +1,15 @@
+<FilesMatch "^(_common\.php|\.stripe-secret)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule !mod_authz_core.c>
+  <Files "_common.php">
+    Order allow,deny
+    Deny from all
+  </Files>
+  <Files ".stripe-secret">
+    Order allow,deny
+    Deny from all
+  </Files>
+</IfModule>
+

@@ -1,0 +1,38 @@
+{
+  "site_settings": {
+    "studio_email": "thederinstudio@gmail.com",
+    "phone": "",
+    "location": "",
+    "booking_cta": "Book a Session",
+    "instagram_url": "https://www.instagram.com/derincamera/",
+    "footer_text": "@2026 DerinStudio",
+    "privacy_text": "",
+    "legal_text": "",
+    "hours_by_day": [],
+    "preloader_images": []
+  },
+  "store_settings": {
+    "rate_per_sq_in": 42,
+    "free_shipping_threshold": 10000,
+    "size_presets": {
+      "standard": [
+        { "w": 12, "h": 18, "label": "12x18" },
+        { "w": 16, "h": 20, "label": "16x20" },
+        { "w": 20, "h": 30, "label": "20x30" },
+        { "w": 24, "h": 36, "label": "24x36" }
+      ],
+      "portrait": [
+        { "w": 6, "h": 9, "label": "6x9" },
+        { "w": 8, "h": 12, "label": "8x12" }
+      ],
+      "pano": [
+        { "w": 5, "h": 15, "label": "5x15" },
+        { "w": 8, "h": 24, "label": "8x24" },
+        { "w": 12, "h": 36, "label": "12x36" }
+      ]
+    },
+    "shipping_methods": []
+  },
+  "gallery_groups": [],
+  "artworks": []
+}

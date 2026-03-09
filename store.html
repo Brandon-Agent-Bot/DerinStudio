@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DerinStudio | Print Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Shop DerinStudio fine art photography prints with curated sizes and premium acrylic finishes."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://derinstudio.com/store" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DerinStudio" />
+    <meta property="og:title" content="DerinStudio | Print Store" />
+    <meta
+      property="og:description"
+      content="Shop DerinStudio fine art photography prints with curated sizes and premium acrylic finishes."
+    />
+    <meta property="og:url" content="https://derinstudio.com/store" />
+    <meta property="og:image" content="https://derinstudio.com/portfolio/print-03.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DerinStudio | Print Store" />
+    <meta
+      name="twitter:description"
+      content="Shop DerinStudio fine art photography prints with curated sizes and premium acrylic finishes."
+    />
+    <meta name="twitter:image" content="https://derinstudio.com/portfolio/print-03.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png?v=20260216" />
+    <link rel="shortcut icon" href="/favicon.png?v=20260216" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20260216" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+
+  <body class="store">
+    <header class="site-header">
+      <a class="site-logo" href="/">derinstudio</a>
+      <nav class="site-nav">
+        <a class="site-nav__link" href="/">Portfolio</a>
+        <a class="site-nav__link" href="/gallery">Gallery</a>
+        <a class="site-nav__link" href="/info">Info</a>
+      </nav>
+      <div class="cart-popover">
+      <a class="site-header__checkout" href="/checkout" aria-label="Checkout">
+        <svg class="site-header__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M6 6h15l-1.5 8.5H8.2L6 6Z"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <path
+            d="M6 6l-1.2-3H2.5"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <circle
+            cx="9.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+          <circle
+            cx="17.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+        </svg>
+        <span class="cart-badge" data-cart-count aria-hidden="true"></span>
+      </a>
+      <div class="mini-cart" data-mini-cart aria-label="Cart preview">
+        <div class="mini-cart__header">Cart</div>
+        <div class="mini-cart__items" data-mini-cart-items></div>
+        <div class="mini-cart__footer">
+          <span>Subtotal</span>
+          <strong data-mini-cart-total>$0</strong>
+          <a class="mini-cart__cta" href="/checkout">Checkout</a>
+        </div>
+      </div>
+
+      </div>
+    </header>
+
+    <main class="store-layout">
+      <section class="store-preview">
+        <div class="store-stage" data-room-stage tabindex="0" aria-label="Print preview">
+          <img class="store-stage__art" data-store-image alt="" />
+        </div>
+      </section>
+
+      <section class="store-config">
+        <a class="store-back" href="/gallery">Back to Gallery</a>
+        <h1 data-store-title></h1>
+
+        <div class="store-material">
+          <span>Material</span>
+          <strong>Acrylic Print</strong>
+        </div>
+
+        <div class="store-sizes">
+          <h2>Select Size (inches)</h2>
+          <div data-size-options></div>
+        </div>
+
+        <div class="store-price">
+          <span>Price</span>
+          <strong data-store-price>$—</strong>
+        </div>
+
+        <button class="store-add">Add to Cart</button>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer__grid">
+        <div class="footer__utility" aria-label="Legal links">
+          <a class="footer__link footer__link--bar" href="/privacy">Privacy</a>
+          <a class="footer__link footer__link--bar" href="/legal">Legal</a>
+        </div>
+        <div class="footer__social" aria-label="Social and contact">
+          <a
+            class="footer__icon-link"
+            data-site-instagram-link
+            href="https://www.instagram.com/derincamera/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="4.2" />
+              <circle cx="12" cy="12" r="4.1" />
+              <circle cx="17.6" cy="6.4" r="0.9" />
+            </svg>
+          </a>
+          <a class="footer__icon-link" data-site-email-link href="mailto:hello@derinstudio.com" aria-label="Email">
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2.2" />
+              <path d="M4.6 7.2 12 12.7l7.4-5.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span data-site-footer-text>@2026 DerinStudio</span>
+      </div>
+    </footer>
+
+    <script src="/prints-data.js"></script>
+    <script src="/js/core/global-core.js"></script>
+    <script src="/store.js?v=20260219-gallery-return"></script>
+    <script src="/cursor-tracker.js"></script>
+    <script src="/cart.js"></script>
+  </body>
+</html>

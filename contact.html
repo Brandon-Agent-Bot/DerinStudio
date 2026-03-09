@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DerinStudio | Contact, Booking, and Commission Requests</title>
+    <meta
+      name="description"
+      content="Contact DerinStudio for commission requests, photography bookings, and print inquiries."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://derinstudio.com/info" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DerinStudio" />
+    <meta property="og:title" content="DerinStudio | Contact, Booking, and Commission Requests" />
+    <meta
+      property="og:description"
+      content="Contact DerinStudio for commission requests, photography bookings, and print inquiries."
+    />
+    <meta property="og:url" content="https://derinstudio.com/info" />
+    <meta property="og:image" content="https://derinstudio.com/portfolio/print-03.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DerinStudio | Contact, Booking, and Commission Requests" />
+    <meta
+      name="twitter:description"
+      content="Contact DerinStudio for commission requests, photography bookings, and print inquiries."
+    />
+    <meta name="twitter:image" content="https://derinstudio.com/portfolio/print-03.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png?v=20260216" />
+    <link rel="shortcut icon" href="/favicon.png?v=20260216" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20260216" />
+    <link rel="stylesheet" href="/styles.css?v=20260304-required2" />
+  </head>
+  <body class="contact-page">
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__fog"></div>
+      <div class="ambient__dust"></div>
+      <div class="ambient__lights"></div>
+      <div class="ambient__orbs"></div>
+      <div class="ambient__rays"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="site-logo" href="/">derinstudio</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="site-nav__link" href="/">Portfolio</a>
+        <a class="site-nav__link" href="/gallery">Gallery</a>
+        <a class="site-nav__link" href="/info">Info</a>
+      </nav>
+      <div class="cart-popover">
+      <a class="site-header__checkout" href="/checkout" aria-label="Checkout">
+        <svg class="site-header__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M6 6h15l-1.5 8.5H8.2L6 6Z"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <path
+            d="M6 6l-1.2-3H2.5"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <circle
+            cx="9.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+          <circle
+            cx="17.5"
+            cy="20"
+            r="1.3"
+            stroke="currentColor"
+            stroke-width="1.4"
+            fill="none"
+          />
+        </svg>
+        <span class="cart-badge" data-cart-count aria-hidden="true"></span>
+      </a>
+      <div class="mini-cart" data-mini-cart aria-label="Cart preview">
+        <div class="mini-cart__header">Cart</div>
+        <div class="mini-cart__items" data-mini-cart-items></div>
+        <div class="mini-cart__footer">
+          <span>Subtotal</span>
+          <strong data-mini-cart-total>$0</strong>
+          <a class="mini-cart__cta" href="/checkout">Checkout</a>
+        </div>
+      </div>
+
+      </div>
+    </header>
+
+    <main class="contact-shell">
+      <section class="contact-hero">
+        <p class="eyebrow">Contact</p>
+      </section>
+
+      <section class="contact-booking" aria-labelledby="contact-booking-title">
+        <div class="contact-booking__panel">
+          <div class="contact-booking__media" aria-hidden="true">
+            <img src="portfolio/print-03.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="contact-booking__content">
+            <p class="contact-booking__label">Appointments</p>
+            <h2 id="contact-booking-title">Book a shoot</h2>
+            <p data-site-booking-cta>
+              Tell me the story you want to capture and we'll create it together.
+            </p>
+            <div class="contact-booking__actions">
+              <a
+                class="btn fluid-book-button"
+                href="#booking-modal"
+                data-booking-open
+                role="button"
+                aria-label="Book now"
+              >
+                <span class="fluid-book-button__label" aria-hidden="true">
+                  <span class="fluid-book-button__text fluid-book-button__text--upper">Book Now</span>
+                  <span class="fluid-book-button__text fluid-book-button__text--lower">Book Now</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div
+        id="booking-modal"
+        class="booking-modal"
+        data-booking-modal
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="booking-modal-title"
+        hidden
+      >
+        <a
+          class="booking-modal__backdrop"
+          href="#"
+          tabindex="-1"
+          data-booking-close
+          aria-label="Close booking form"
+        ></a>
+        <div class="booking-modal__content">
+          <a class="booking-modal__close" href="#" data-booking-close aria-label="Close booking form">
+            Close
+          </a>
+          <p class="contact-booking__label">Appointments</p>
+          <h3 id="booking-modal-title">Book a shoot</h3>
+          <p class="booking-modal__lead" data-site-booking-cta>
+            Tell me the story you want to capture and we'll create it together.
+          </p>
+          <form class="commission-form booking-form" data-booking-form>
+            <div class="commission-form__field">
+              <label for="booking-full-name">Full name</label>
+              <input id="booking-full-name" name="full_name" type="text" autocomplete="name" required />
+            </div>
+            <div class="commission-form__field">
+              <label for="booking-email">Email</label>
+              <input id="booking-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="commission-form__field">
+              <label for="booking-phone">Phone</label>
+              <input
+                id="booking-phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                inputmode="numeric"
+                maxlength="14"
+                placeholder="(123)-456-7890"
+                pattern="\([0-9]{3}\)-[0-9]{3}-[0-9]{4}"
+                title="Use format (123)-456-7890"
+              />
+            </div>
+            <div class="commission-form__field">
+              <label for="booking-shoot-type">Shoot type</label>
+              <input
+                id="booking-shoot-type"
+                name="shoot_type"
+                type="text"
+                placeholder="Portrait, event, editorial"
+                required
+              />
+            </div>
+            <div class="commission-form__field">
+              <label for="booking-date">Preferred date</label>
+              <input id="booking-date" name="preferred_date" type="date" required />
+            </div>
+            <div class="commission-form__field">
+              <label for="booking-time">Preferred time</label>
+              <input
+                id="booking-time"
+                name="preferred_time"
+                type="text"
+                placeholder="Morning, 3pm, flexible"
+                required
+              />
+            </div>
+            <div class="commission-form__field is-full">
+              <label for="booking-location">Location</label>
+              <input
+                id="booking-location"
+                name="location"
+                type="text"
+                placeholder="Chicago, studio, on-site"
+                required
+              />
+            </div>
+            <div class="commission-form__field is-full">
+              <label for="booking-notes">Notes</label>
+              <textarea
+                id="booking-notes"
+                name="notes"
+                rows="4"
+                placeholder="Tell us about the look, scope, and any timing details."
+              ></textarea>
+            </div>
+            <div class="commission-form__actions">
+              <button class="btn btn--primary" type="submit">Send booking request</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="booking-flash" aria-hidden="true"></div>
+
+      <section class="contact-grid">
+        <form class="contact-card contact-form commission-form" method="post">
+          <h2>Commission Request</h2>
+          <div class="commission-form__field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="commission-form__field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="commission-form__field">
+            <label for="contact-phone">Phone (optional)</label>
+            <input
+              id="contact-phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              inputmode="numeric"
+              maxlength="14"
+              placeholder="(123)-456-7890"
+              pattern="\([0-9]{3}\)-[0-9]{3}-[0-9]{4}"
+              title="Use format (123)-456-7890"
+            />
+          </div>
+          <div class="commission-form__field is-full">
+            <label for="contact-inquiry-type">Inquiry type</label>
+            <select id="contact-inquiry-type" name="inquiry_type">
+              <option value="general">General</option>
+              <option value="commission">Commission</option>
+              <option value="booking">Booking</option>
+              <option value="store">Store</option>
+            </select>
+          </div>
+          <div class="commission-form__field is-full">
+            <label for="contact-message">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="6"
+              placeholder="Tell us about the piece, size, timeline, and any reference images."
+              required
+            ></textarea>
+          </div>
+          <div class="commission-form__actions">
+            <button class="btn btn--primary" type="submit">Send message</button>
+          </div>
+        </form>
+
+        <div class="contact-card">
+          <h2>Studio details</h2>
+          <p>
+            The studio accepts commissioned work.
+          </p>
+          <div class="contact-meta">
+            <div>
+              <span>Email</span>
+              <a class="contact-link" data-site-email-link href="mailto:thederinstudio@gmail.com"
+                ><span data-site-email-text>thederinstudio@gmail.com</span></a
+              >
+            </div>
+            <div>
+              <span>Phone</span>
+              <a class="contact-link" data-site-phone-link href="tel:+18722227577"
+                ><span data-site-phone-text>872.222.7577</span></a
+              >
+            </div>
+            <div>
+              <span>Studio</span>
+              <strong data-site-location>Chicago, IL</strong>
+            </div>
+            <div>
+              <span>Hours</span>
+              <div data-site-hours>
+                <strong>Mon-Fri · 8am-6pm</strong><br />
+                <strong>Saturday · 9am-3pm</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer__grid">
+        <div class="footer__utility" aria-label="Legal links">
+          <a class="footer__link footer__link--bar" href="/privacy">Privacy</a>
+          <a class="footer__link footer__link--bar" href="/legal">Legal</a>
+        </div>
+        <div class="footer__social" aria-label="Social and contact">
+          <a
+            class="footer__icon-link"
+            data-site-instagram-link
+            href="https://www.instagram.com/derincamera/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="4.2" />
+              <circle cx="12" cy="12" r="4.1" />
+              <circle cx="17.6" cy="6.4" r="0.9" />
+            </svg>
+          </a>
+          <a class="footer__icon-link" data-site-email-link href="mailto:hello@derinstudio.com" aria-label="Email">
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2.2" />
+              <path d="M4.6 7.2 12 12.7l7.4-5.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span data-site-footer-text>@2026 DerinStudio</span>
+      </div>
+    </footer>
+
+    <script src="/js/core/global-core.js"></script>
+    <script src="/cursor-tracker.js"></script>
+    <script src="/cart.js"></script>
+    <script src="/contact.js?v=20260304-required2"></script>
+  </body>
+</html>

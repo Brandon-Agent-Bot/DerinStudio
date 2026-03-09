@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redirecting...</title>
+    <script>
+      (() => {
+        const target = `/privacy/terms.html${window.location.search || ''}${window.location.hash || ''}`;
+        window.location.replace(target);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=/privacy/terms.html" />
+    </noscript>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/privacy/terms.html">Terms</a>...</p>
+  </body>
+</html>
